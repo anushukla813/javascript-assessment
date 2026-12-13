@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learner's Calculator</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Learner's Performance Calculator</h1>
+
+        <label for="learnerName">Learner's name:</label>
+        <input type="text" id="learnerName" placeholder="Enter name">
+
+        <label for="module1">Module 1 Marks:</label>
+        <input type="number" id="module1" placeholder="Enter marks">
+
+        <label for="module2">Module 2 Marks:</label>
+        <input type="number" id="module2" placeholder="Enter marks">
+
+        <label for="module3">Module 3 Marks:</label>
+        <input type="number" id="module3" placeholder="Enter marks">
+
+        <button id="calculateBtn">Calculate</button>
+
+        <p id="errorMessage" class="error" role="alert"></p>
+
+        <div id="result" class="result hidden">
+            <h2>Results Summary</h2>
+            <p>Name:<span id="resName"></span></p>
+            <p>Total:<span id="resTotal"></span></p>
+            <p>Average:<span id="resAverage"></span></p>
+            <p>Grade:<span id="resGrade"></span></p>
+        </div>
+        </main>
+
+        <script src="script.js"></script>
+        </body>
+        </html>
