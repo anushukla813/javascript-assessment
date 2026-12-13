@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VerveAI.co Contact Form</title>
+    <link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+    <main class="container">
+        <h1>Contact VerveAI.co</h1>
+
+        <div id="successMessage" class="success hidden" role="status">
+            Form submitted successfully. Thank you for contacting VerveAI.co!
+        </div>
+
+        <form id="contactForm" novalidate>
+            <div class="field">
+                <label for="fullName">
+                    Full Name
+                </label>
+                <input type="text" id="fullName" placeholder="Enter your full name">
+                <p id="fullNameError" class="error"></p>
+            </div>
+
+            <div class="field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="name@gmail.com"/>
+                <p id="emailError" class="error"></p>
+            </div>
+
+            <div class="field">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+918755677176"/>
+                <p id="phoneError" class="error"></p>
+            </div>
+
+            <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+                <p id="messageError" class="error"></p>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
