@@ -1,0 +1,96 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f1f5f9;
+  margin: 0;
+  padding: 24px;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+h1 { color: #1e3a5f; margin-top: 0; font-size: 24px; }
+
+.task-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.task-form input[type="text"] { flex: 1 1 200px; }
+
+input[type="text"],
+select {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn-add { background: #1e3a5f; color: #ffffff; }
+.btn-add:hover { background: #2c5282; }
+
+.error { color: #b91c1c; font-size: 14px; margin: 8px 0 0; min-height: 18px; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.filters { display: flex; gap: 8px; }
+
+.filter-btn {
+  background: #ffffff;
+  color: #1e3a5f;
+  border: 1px solid #1e3a5f;
+}
+.filter-btn.active { background: #1e3a5f; color: #ffffff; }
+
+.count { color: #475569; margin: 0; font-size: 14px; }
+
+.task-list { list-style: none; padding: 0; margin: 0; }
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.task-text { flex: 1; word-break: break-word; }
+.task-item.completed .task-text { text-decoration: line-through; color: #94a3b8; }
+
+.badge { font-size: 12px; font-weight: bold; padding: 3px 8px; border-radius: 12px; }
+.badge-high { background: #fee2e2; color: #991b1b; }
+.badge-medium { background: #fef9c3; color: #854d0e; }
+.badge-low { background: #dcfce7; color: #166534; }
+
+.btn-edit { background: #e0e7ff; color: #3730a3; }
+.btn-delete { background: #fee2e2; color: #991b1b; }
+.btn-save { background: #1e3a5f; color: #ffffff; }
+.btn-cancel { background: #e2e8f0; color: #334155; }
+
+.edit-input { flex: 1; }
+
+.empty { text-align: center; color: #64748b; }
+.hidden { display: none; }
